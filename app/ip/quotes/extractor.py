@@ -55,7 +55,7 @@ class StubModelClient:
 
 
 class LocalModelClient:  # pragma: no cover - 需要真实端点
-    """可选真实客户端占位：仅当环境变量齐全时才可用。
+    """可选的真实客户端：仅当环境变量齐全时才启用。
 
     硬约束：endpoint 必须指向境内自建或私有部署的推理服务，
     **不得把转写稿发送到境外服务**。因此这里不设任何默认公网地址，
@@ -198,7 +198,7 @@ def parse_model_output(raw: str) -> list:
 
 
 def _episode_id_from_prompt(prompt: str) -> str:
-    """取提示词里最后一个 episode_id：模板正文里的占位示例在前，真实输入在后。"""
+    """取提示词里最后一个 episode_id：模板正文里的示例在前，真实输入在后。"""
     matches = re.findall(r'"episode_id"\s*:\s*"([^"]+)"', prompt)
     return matches[-1] if matches else ""
 
