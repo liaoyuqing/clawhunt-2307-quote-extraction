@@ -69,13 +69,13 @@ def main() -> int:
 
     ledger = json.loads((ROOT / "results" / "control-ledger.json").read_text(encoding="utf-8"))
     rows = ["# 5 期运行结论（由 scripts/make_evidence.py 生成）", ""]
-    rows.append("| 期 | 段数 | 候选 | 入选 | 丢弃 | schema | AC2 占位符 | AC3 audience |")
+    rows.append("| 期 | 段数 | 候选 | 入选 | 丢弃 | schema | AC2 掩码标记 | AC3 audience |")
     rows.append("| --- | --- | --- | --- | --- | --- | --- | --- |")
     for row in ledger["episodes"]:
         rows.append(
             f"| {row['episode_id']} | {row['segments']} | {row['candidates']} | {row['kept']} | "
             f"{row['dropped']} | {'PASS' if row['schema_valid'] else 'FAIL'} | "
-            f"{'PASS' if row['ac2'] else 'FAIL'}（{row['placeholder_hits']} 命中） | "
+            f"{'PASS' if row['ac2'] else 'FAIL'}（{row['mask_token_hits']} 命中） | "
             f"{'PASS' if row['ac3'] else 'FAIL'}（{row['audience_hits']} 命中） |"
         )
     rows.append("")

@@ -81,7 +81,7 @@
   "dropped_summary": {
     "amount": 1,
     "business_metric": 1,
-    "placeholder": 1,
+    "mask_token": 1,
     "speaker_role_not_allowed": 1
   }
 }

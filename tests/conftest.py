@@ -36,7 +36,7 @@ def make_transcript(segments, episode_id="ep-test", sanitizer_version="ip.saniti
 
 @pytest.fixture
 def transcript():
-    """10 段，覆盖 host / guest / audience、占位符、金额、可引用句。"""
+    """10 段，覆盖 host / guest / audience、掩码标记、金额、可引用句。"""
     return make_transcript(
         [
             (1, "host", "欢迎回到节目，今天聊一个正在发生的变化。"),

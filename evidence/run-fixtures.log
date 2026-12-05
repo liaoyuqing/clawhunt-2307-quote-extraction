@@ -10,14 +10,14 @@ ep05    |       26 |         12 |    9 |       3 | PASS   | PASS | PASS
   amount                       6
   business_metric              4
   cross_segment                1
-  placeholder                  5
+  mask_token                   5
   reason_too_long              1
   rewrite                      1
   speaker_role_not_allowed     5
   too_long                     1
   合计丢弃 24 条
 
-AC2 占位符自动检查: PASS（0 命中）
+AC2 掩码标记自动检查: PASS（0 命中）
 AC3 audience 自动检查: PASS（0 命中）
 
 RESULT: PASS

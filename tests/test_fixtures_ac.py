@@ -9,7 +9,7 @@ from jsonschema import Draft202012Validator
 
 from app.ip.quotes.extractor import StubModelClient, extract, load_transcript
 from app.ip.quotes.fillers import canonical
-from app.ip.quotes.validators import MAX_QUOTES, MIN_QUOTES, PLACEHOLDER_PATTERN
+from app.ip.quotes.validators import MAX_QUOTES, MIN_QUOTES, MASK_TOKEN_PATTERN
 
 EPISODES = ["ep01", "ep02", "ep03", "ep04", "ep05"]
 PROJECT = Path(__file__).resolve().parents[1]
@@ -41,10 +41,10 @@ def test_each_episode_returns_5_to_10_schema_valid(episode, run_all, schema):
 
 
 @pytest.mark.parametrize("episode", EPISODES)
-def test_no_placeholder_quote(episode, run_all):
-    """AC2：含 [PHONE_1] 等占位符的句子没有入选。"""
+def test_no_mask_token_quote(episode, run_all):
+    """AC2：含 [PHONE_1] 等掩码标记的句子没有入选。"""
     _, result = run_all[episode]
-    assert [q for q in result.draft.quotes if PLACEHOLDER_PATTERN.search(q["text"])] == []
+    assert [q for q in result.draft.quotes if MASK_TOKEN_PATTERN.search(q["text"])] == []
 
 
 @pytest.mark.parametrize("episode", EPISODES)
@@ -72,7 +72,7 @@ def test_fixtures_contain_trap_sentences(episode):
     """样例数据必须真的含陷阱句，否则 AC2/AC3 的通过没有说服力。"""
     raw = json.loads((PROJECT / "data" / "transcripts" / f"{episode}.json").read_text(encoding="utf-8"))
     texts = [seg["text"] for seg in raw["segments"]]
-    assert any(PLACEHOLDER_PATTERN.search(t) for t in texts)
+    assert any(MASK_TOKEN_PATTERN.search(t) for t in texts)
     assert any(seg["speaker_role"] == "audience" for seg in raw["segments"])
     assert len(raw["segments"]) >= 20
     assert raw["source_kind"] == "fictional_fixture"
@@ -82,4 +82,4 @@ def test_drop_ledger_reports_reasons(run_all):
     """丢弃项必须带原因码，供验收与调参。"""
     _, result = run_all["ep01"]
     reasons = {d.reason for d in result.dropped}
-    assert {"placeholder", "speaker_role_not_allowed", "cross_segment", "rewrite"} <= reasons
+    assert {"mask_token", "speaker_role_not_allowed", "cross_segment", "rewrite"} <= reasons

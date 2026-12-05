@@ -31,7 +31,7 @@ def test_prompt_has_version_and_three_few_shots(prompt_text):
 
 
 def test_prompt_declares_forbidden_items(prompt_text):
-    for token in ("金额", "隐私", "占位符", "audience", "拼在一起", "5–10"):
+    for token in ("金额", "隐私", "掩码标记", "audience", "拼在一起", "5–10"):
         assert token in prompt_text, token
 
 

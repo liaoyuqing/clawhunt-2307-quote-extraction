@@ -27,7 +27,7 @@ app/ip/sanitize.py                 统一脱敏入口（调用前门禁）
 app/ip/quotes/models.py            数据结构：Segment / Transcript / 候选 / 丢弃项
 app/ip/quotes/fillers.py           口语填充词归一化（逐字引用比较用）
 app/ip/quotes/validators.py        校验层（本单核心）
-app/ip/quotes/extractor.py         调用层：ModelClient 协议 + 桩 + 真实客户端占位 + L1 草稿
+app/ip/quotes/extractor.py         调用层：ModelClient 协议 + 离线桩 + 真实客户端 + L1 草稿
 app/main.py                        可选 FastAPI 挂载点
 data/transcripts/ep01..ep05.json   5 期虚构转写稿（每期 25–27 段）
 data/model_outputs/ep01..ep05.json 离线桩的预置模型输出（含故意违规的陷阱候选）
@@ -90,7 +90,7 @@ python -m uvicorn app.main:app
 
 1. `seq` 存在于本期转写稿；
 2. `speaker_role` ∈ {host, guest}，**且与原文该段角色一致**（把 audience 改标成 guest 也会被拦）；
-3. 文本不含脱敏占位符 `[PHONE_1]` 这类 `[A-Z_]+_数字`；
+3. 文本不含脱敏掩码标记 `[PHONE_1]` 这类 `[A-Z_]+_数字`；
 4. 文本不含金额（`800元`、`3.5万元`、`￥800`、`八十万元`）与经营数字（`三倍`、`四成`、`30%`）；
 5. `theme` ∈ {观点, 经历, 方法, 反思}；
 6. **逐字引用**：去掉口语填充词后，必须是同一 `seq` 原文的子串；
@@ -100,7 +100,7 @@ python -m uvicorn app.main:app
 10. 超过 10 条时丢弃尾部；少于 5 条时**抛 `InsufficientQuotesError` 判定本次失败**，绝不凑数。
 
 不合规候选一律**丢弃**（不截断、不改写），并在返回里给 `dropped[]` 与稳定原因码：
-`empty_text` / `seq_invalid` / `seq_not_found` / `speaker_role_not_allowed` / `placeholder` /
+`empty_text` / `seq_invalid` / `seq_not_found` / `speaker_role_not_allowed` / `mask token` /
 `amount` / `business_metric` / `theme_not_in_enum` / `cross_segment` / `rewrite` /
 `too_short` / `too_long` / `reason_missing` / `reason_too_long` / `duplicate` / `duplicate_seq` / `over_limit`。
 
@@ -153,7 +153,7 @@ class ModelClient(Protocol):
 | 验收项 | 实现 | 用例 / 脚本 |
 | --- | --- | --- |
 | 5 期每期 5–10 条且通过 Schema | `validators.py` 条数边界 + `schema/quotes.schema.json` | `tests/test_fixtures_ac.py::test_each_episode_returns_5_to_10_schema_valid`、`scripts/validate_results.py` |
-| 含占位符句子不入选 | `validators.py` 的 `PLACEHOLDER_PATTERN` 拦截 | `tests/test_validators.py::test_placeholder_candidate_is_dropped`、`test_no_placeholder_quote` |
+| 含掩码标记句子不入选 | `validators.py` 的 `MASK_TOKEN_PATTERN` 拦截 | `tests/test_validators.py::test_mask_token_candidate_is_dropped`、`test_no_mask_token_quote` |
 | audience 不入选 | 角色枚举 + 与原文角色比对 | `tests/test_validators.py::test_audience_candidate_is_dropped`、`test_no_audience_quote` |
 | 提示词含版本号与 3 条 few-shot | `prompts/ip_quotes_v1.md` | `tests/test_extractor.py::test_prompt_has_version_and_three_few_shots` |
 

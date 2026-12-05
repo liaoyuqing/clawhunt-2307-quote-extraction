@@ -16,7 +16,7 @@ RAW_PII_PATTERNS = (
     re.compile(r"(?<!\d)\d{17}[\dXx](?!\d)"),
 )
 
-PLACEHOLDER_PATTERN = re.compile(r"\[[A-Z_]+_\d+\]")
+MASK_TOKEN_PATTERN = re.compile(r"\[[A-Z_]+_\d+\]")
 
 
 class UnsanitizedTranscriptError(ValueError):

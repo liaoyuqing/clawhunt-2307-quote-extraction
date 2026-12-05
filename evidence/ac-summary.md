@@ -1,6 +1,6 @@
 # 5 期运行结论（由 scripts/make_evidence.py 生成）
 
-| 期 | 段数 | 候选 | 入选 | 丢弃 | schema | AC2 占位符 | AC3 audience |
+| 期 | 段数 | 候选 | 入选 | 丢弃 | schema | AC2 掩码标记 | AC3 audience |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | ep01 | 26 | 16 | 8 | 8 | PASS | PASS（0 命中） | PASS（0 命中） |
 | ep02 | 27 | 12 | 7 | 5 | PASS | PASS（0 命中） | PASS（0 命中） |
@@ -13,7 +13,7 @@
 - amount: 6
 - business_metric: 4
 - cross_segment: 1
-- placeholder: 5
+- mask_token: 5
 - reason_too_long: 1
 - rewrite: 1
 - speaker_role_not_allowed: 5

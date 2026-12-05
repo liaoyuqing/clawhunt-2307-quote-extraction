@@ -1,4 +1,4 @@
-"""校验层单测：逐字引用、占位符、audience、跨段拼接、长度、条数。"""
+"""校验层单测：逐字引用、掩码标记、audience、跨段拼接、长度、条数。"""
 from __future__ import annotations
 
 import pytest
@@ -10,7 +10,7 @@ from app.ip.quotes.validators import (
     InsufficientQuotesError,
     has_amount,
     has_business_metric,
-    has_placeholder,
+    has_mask_token,
     validate_quotes,
 )
 
@@ -66,12 +66,12 @@ def test_accepts_verbatim_quotes(transcript):
     assert {q["speaker_role"] for q in outcome.quotes} <= {"host", "guest"}
 
 
-def test_placeholder_candidate_is_dropped(transcript):
+def test_mask_token_candidate_is_dropped(transcript):
     quotes = valid_five(transcript)
     quotes.append(cand("会后可以打我电话，号码是 [PHONE_1]。", 6, theme="经历"))
     outcome = validate_quotes(transcript, quotes)
     assert all("[PHONE_1]" not in q["text"] for q in outcome.quotes)
-    assert any(d.reason == "placeholder" for d in outcome.dropped)
+    assert any(d.reason == "mask_token" for d in outcome.dropped)
 
 
 def test_audience_candidate_is_dropped(transcript):

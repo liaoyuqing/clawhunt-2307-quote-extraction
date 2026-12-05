@@ -3,7 +3,7 @@
 用法（在工程根执行）：
     python scripts/run_fixtures.py
 
-退出码：0 全部通过；1 有硬性失败（条数越界、占位符/audience 入选、schema 不过）。
+退出码：0 全部通过；1 有硬性失败（条数越界、掩码标记/audience 入选、schema 不过）。
 """
 from __future__ import annotations
 
@@ -15,7 +15,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
 from app.ip.quotes.extractor import StubModelClient, extract, load_transcript  # noqa: E402
-from app.ip.quotes.validators import MAX_QUOTES, MIN_QUOTES, PLACEHOLDER_PATTERN  # noqa: E402
+from app.ip.quotes.validators import MAX_QUOTES, MIN_QUOTES, MASK_TOKEN_PATTERN  # noqa: E402
 
 EPISODES = ["ep01", "ep02", "ep03", "ep04", "ep05"]
 
@@ -57,8 +57,8 @@ def main() -> int:
         )
 
         errs = schema_errors(payload, schema)
-        # AC2：占位符句子没有入选
-        placeholder_hits = [q for q in payload["quotes"] if PLACEHOLDER_PATTERN.search(q["text"])]
+        # AC2：掩码标记句子没有入选
+        mask_token_hits = [q for q in payload["quotes"] if MASK_TOKEN_PATTERN.search(q["text"])]
         # AC3：audience 句子没有入选（角色字段 + 原文真实角色双重检查）
         by_seq = {seg.seq: seg for seg in transcript.segments}
         audience_hits = [
@@ -74,7 +74,7 @@ def main() -> int:
                 deletes.append(q["seq"])
 
         ac1 = MIN_QUOTES <= len(payload["quotes"]) <= MAX_QUOTES and not errs
-        ac2 = not placeholder_hits
+        ac2 = not mask_token_hits
         ac3 = not audience_hits
         ac_quote = not deletes
 
@@ -88,7 +88,7 @@ def main() -> int:
                 "drop_reasons": _counts(result.dropped),
                 "schema_valid": not errs,
                 "schema_errors": [e.message for e in errs],
-                "placeholder_hits": len(placeholder_hits),
+                "mask_token_hits": len(mask_token_hits),
                 "audience_hits": len(audience_hits),
                 "verbatim_violations": deletes,
                 "ac1": ac1,
@@ -121,7 +121,7 @@ def main() -> int:
     print(f"  合计丢弃 {sum(agg.values())} 条")
 
     print()
-    print("AC2 占位符自动检查: " + ("PASS（0 命中）" if all(r["ac2"] for r in ledger) else "FAIL"))
+    print("AC2 掩码标记自动检查: " + ("PASS（0 命中）" if all(r["ac2"] for r in ledger) else "FAIL"))
     print("AC3 audience 自动检查: " + ("PASS（0 命中）" if all(r["ac3"] for r in ledger) else "FAIL"))
 
     if failures:

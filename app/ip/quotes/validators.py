@@ -26,8 +26,8 @@ MAX_REASON_LENGTH = 30
 THEMES = ("观点", "经历", "方法", "反思")
 SPEAKER_ROLES = ("host", "guest")
 
-# 脱敏占位符，例如 [PHONE_1]、[WECHAT_1]、[EMAIL_2]
-PLACEHOLDER_PATTERN = re.compile(r"\[[A-Z_]+_\d+\]")
+# 脱敏掩码标记，例如 [PHONE_1]、[WECHAT_1]、[EMAIL_2]
+MASK_TOKEN_PATTERN = re.compile(r"\[[A-Z_]+_\d+\]")
 
 # 金额：数字 + 币种/单位，以及中文数字 + 万/千 的口语金额
 AMOUNT_PATTERNS = (
@@ -75,8 +75,8 @@ def _reason_counts(dropped: Iterable[DroppedCandidate]) -> dict:
     return dict(sorted(counts.items()))
 
 
-def has_placeholder(text: str) -> bool:
-    return bool(PLACEHOLDER_PATTERN.search(text or ""))
+def has_mask_token(text: str) -> bool:
+    return bool(MASK_TOKEN_PATTERN.search(text or ""))
 
 
 def has_amount(text: str) -> bool:
@@ -151,9 +151,9 @@ def validate_quotes(
             )
             continue
 
-        # 3) 占位符不得入选
-        if has_placeholder(text):
-            outcome.dropped.append(DroppedCandidate(text, seq, "placeholder", "文本含脱敏占位符"))
+        # 3) 掩码标记不得入选
+        if has_mask_token(text):
+            outcome.dropped.append(DroppedCandidate(text, seq, "mask_token", "文本含脱敏掩码标记"))
             continue
 
         # 4) 金额 / 经营数字 / 未公开商业数据
