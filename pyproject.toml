@@ -1,0 +1,12 @@
+[project]
+name = "clawhunt-2307-quote-extraction"
+version = "1.0.0"
+description = "个人 IP 内容助手 · 金句候选抽取提示词与逐字引用校验"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q -W ignore::DeprecationWarning"
+
+[tool.ruff]
+line-length = 110

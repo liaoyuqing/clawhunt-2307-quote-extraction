@@ -1,0 +1,113 @@
+{
+  "episodes": [
+    {
+      "episode_id": "ep01",
+      "segments": 26,
+      "candidates": 16,
+      "kept": 8,
+      "dropped": 8,
+      "drop_reasons": {
+        "amount": 1,
+        "business_metric": 1,
+        "cross_segment": 1,
+        "placeholder": 1,
+        "reason_too_long": 1,
+        "rewrite": 1,
+        "speaker_role_not_allowed": 1,
+        "too_long": 1
+      },
+      "schema_valid": true,
+      "schema_errors": [],
+      "placeholder_hits": 0,
+      "audience_hits": 0,
+      "verbatim_violations": [],
+      "ac1": true,
+      "ac2": true,
+      "ac3": true
+    },
+    {
+      "episode_id": "ep02",
+      "segments": 27,
+      "candidates": 12,
+      "kept": 7,
+      "dropped": 5,
+      "drop_reasons": {
+        "amount": 2,
+        "business_metric": 1,
+        "placeholder": 1,
+        "speaker_role_not_allowed": 1
+      },
+      "schema_valid": true,
+      "schema_errors": [],
+      "placeholder_hits": 0,
+      "audience_hits": 0,
+      "verbatim_violations": [],
+      "ac1": true,
+      "ac2": true,
+      "ac3": true
+    },
+    {
+      "episode_id": "ep03",
+      "segments": 25,
+      "candidates": 14,
+      "kept": 10,
+      "dropped": 4,
+      "drop_reasons": {
+        "amount": 1,
+        "business_metric": 1,
+        "placeholder": 1,
+        "speaker_role_not_allowed": 1
+      },
+      "schema_valid": true,
+      "schema_errors": [],
+      "placeholder_hits": 0,
+      "audience_hits": 0,
+      "verbatim_violations": [],
+      "ac1": true,
+      "ac2": true,
+      "ac3": true
+    },
+    {
+      "episode_id": "ep04",
+      "segments": 26,
+      "candidates": 13,
+      "kept": 9,
+      "dropped": 4,
+      "drop_reasons": {
+        "amount": 1,
+        "business_metric": 1,
+        "placeholder": 1,
+        "speaker_role_not_allowed": 1
+      },
+      "schema_valid": true,
+      "schema_errors": [],
+      "placeholder_hits": 0,
+      "audience_hits": 0,
+      "verbatim_violations": [],
+      "ac1": true,
+      "ac2": true,
+      "ac3": true
+    },
+    {
+      "episode_id": "ep05",
+      "segments": 26,
+      "candidates": 12,
+      "kept": 9,
+      "dropped": 3,
+      "drop_reasons": {
+        "amount": 1,
+        "placeholder": 1,
+        "speaker_role_not_allowed": 1
+      },
+      "schema_valid": true,
+      "schema_errors": [],
+      "placeholder_hits": 0,
+      "audience_hits": 0,
+      "verbatim_violations": [],
+      "ac1": true,
+      "ac2": true,
+      "ac3": true
+    }
+  ],
+  "prompt_version": "ip.quotes.v1"
+}

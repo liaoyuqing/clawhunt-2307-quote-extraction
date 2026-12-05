@@ -1,0 +1,69 @@
+{
+  "version": "ip.quotes.v1",
+  "episode_id": "ep04",
+  "quotes": [
+    {
+      "text": "考核的本质不是分钱，是告诉团队什么行为值得被看见。",
+      "seq": 24,
+      "speaker_role": "guest",
+      "theme": "观点",
+      "reason": "重新定义考核，有高度"
+    },
+    {
+      "text": "抽查的人不背指标，他才敢说真话，这条比制度本身重要。",
+      "seq": 18,
+      "speaker_role": "guest",
+      "theme": "反思",
+      "reason": "反直觉的制度洞察"
+    },
+    {
+      "text": "考核不改，培训就是表演。",
+      "seq": 2,
+      "speaker_role": "guest",
+      "theme": "观点",
+      "reason": "极短对句，冲击力强"
+    },
+    {
+      "text": "但留下来的人，人均产出反而更高，因为他不再靠运气。",
+      "seq": 12,
+      "speaker_role": "guest",
+      "theme": "反思",
+      "reason": "用结果回应质疑"
+    },
+    {
+      "text": "一次有效的撮合要满足三个条件：双方见面、有明确下一步、能追溯。",
+      "seq": 14,
+      "speaker_role": "guest",
+      "theme": "方法",
+      "reason": "三条件定义清楚"
+    },
+    {
+      "text": "因为人只会为被计量的东西调整动作，这是很朴素的道理。",
+      "seq": 4,
+      "speaker_role": "guest",
+      "theme": "观点",
+      "reason": "点出行为与计量的关系"
+    },
+    {
+      "text": "状态字段不要超过六个，多了就没人维护。",
+      "seq": 21,
+      "speaker_role": "guest",
+      "theme": "方法",
+      "reason": "字段控制经验，可复用"
+    },
+    {
+      "text": "会跑，第一年走了四个人，我们认了这个代价。",
+      "seq": 11,
+      "speaker_role": "guest",
+      "theme": "经历",
+      "reason": "承认代价，真实"
+    },
+    {
+      "text": "每条撮合在系统里是一条记录，状态从待见面走到已成交。",
+      "seq": 20,
+      "speaker_role": "guest",
+      "theme": "方法",
+      "reason": "状态流转可落地"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+schema: schema/quotes.schema.json (draft 2020-12)
+episode | quotes | schema | errors
+--------|--------|--------|-------
+ep01    |      8 | PASS   | 0
+ep02    |      7 | PASS   | 0
+ep03    |     10 | PASS   | 0
+ep04    |      9 | PASS   | 0
+ep05    |      9 | PASS   | 0
+
+RESULT: PASS

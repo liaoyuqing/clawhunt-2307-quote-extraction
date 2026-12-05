@@ -1,0 +1,227 @@
+{
+  "episode_id": "ep02",
+  "title": "信任是怎么长出来的",
+  "topic": "会员之间的信任机制与新人融入设计",
+  "source_kind": "fictional_fixture",
+  "sanitized": true,
+  "sanitizer_version": "ip.sanitize.v1",
+  "duration_sec": 396,
+  "segments": [
+    {
+      "seq": 1,
+      "speaker_role": "host",
+      "speaker_label": "主持人",
+      "timestamp": "00:00:10",
+      "start_ms": 10000,
+      "text": "这期我们聊一个更慢的话题，会员之间的信任。"
+    },
+    {
+      "seq": 2,
+      "speaker_role": "guest",
+      "speaker_label": "嘉宾",
+      "timestamp": "00:00:24",
+      "start_ms": 24000,
+      "text": "嗯，我觉得信任不是活动办出来的。"
+    },
+    {
+      "seq": 3,
+      "speaker_role": "host",
+      "speaker_label": "主持人",
+      "timestamp": "00:00:38",
+      "start_ms": 38000,
+      "text": "那是什么长出来的？"
+    },
+    {
+      "seq": 4,
+      "speaker_role": "guest",
+      "speaker_label": "嘉宾",
+      "timestamp": "00:00:52",
+      "start_ms": 52000,
+      "text": "是重复的小事，一个人连续三次说到做到，你才会信他。"
+    },
+    {
+      "seq": 5,
+      "speaker_role": "guest",
+      "speaker_label": "嘉宾",
+      "timestamp": "00:01:10",
+      "start_ms": 70000,
+      "text": "我们做过一个实验，把同一批会员放进不同的小组。"
+    },
+    {
+      "seq": 6,
+      "speaker_role": "host",
+      "speaker_label": "主持人",
+      "timestamp": "00:01:28",
+      "start_ms": 88000,
+      "text": "结果差得多吗？"
+    },
+    {
+      "seq": 7,
+      "speaker_role": "guest",
+      "speaker_label": "嘉宾",
+      "timestamp": "00:01:36",
+      "start_ms": 96000,
+      "text": "差别很大，有固定小组的那批，半年后合作次数是多出来的三倍。"
+    },
+    {
+      "seq": 8,
+      "speaker_role": "host",
+      "speaker_label": "主持人",
+      "timestamp": "00:01:58",
+      "start_ms": 118000,
+      "text": "三倍这个数字挺惊人。"
+    },
+    {
+      "seq": 9,
+      "speaker_role": "guest",
+      "speaker_label": "嘉宾",
+      "timestamp": "00:02:06",
+      "start_ms": 126000,
+      "text": "其实不惊人，因为另一批人一年只在这种场合见两次面。"
+    },
+    {
+      "seq": 10,
+      "speaker_role": "audience",
+      "speaker_label": "听众",
+      "timestamp": "00:02:24",
+      "start_ms": 144000,
+      "text": "我觉得这种小组最后还是变成熟人局，新人根本进不去。"
+    },
+    {
+      "seq": 11,
+      "speaker_role": "host",
+      "speaker_label": "主持人",
+      "timestamp": "00:02:40",
+      "start_ms": 160000,
+      "text": "这个质疑很实在。"
+    },
+    {
+      "seq": 12,
+      "speaker_role": "guest",
+      "speaker_label": "嘉宾",
+      "timestamp": "00:02:48",
+      "start_ms": 168000,
+      "text": "对，所以我们规定每个小组必须留两个新名额，老成员负责介绍。"
+    },
+    {
+      "seq": 13,
+      "speaker_role": "guest",
+      "speaker_label": "嘉宾",
+      "timestamp": "00:03:06",
+      "start_ms": 186000,
+      "text": "嗯，新人第一次说话的体验，决定了他还来不来第二次。"
+    },
+    {
+      "seq": 14,
+      "speaker_role": "host",
+      "speaker_label": "主持人",
+      "timestamp": "00:03:22",
+      "start_ms": 202000,
+      "text": "你们怎么设计第一次说话？"
+    },
+    {
+      "seq": 15,
+      "speaker_role": "guest",
+      "speaker_label": "嘉宾",
+      "timestamp": "00:03:30",
+      "start_ms": 210000,
+      "text": "每个新人进门先被问一个问题，而不是先自我介绍。"
+    },
+    {
+      "seq": 16,
+      "speaker_role": "guest",
+      "speaker_label": "嘉宾",
+      "timestamp": "00:03:48",
+      "start_ms": 228000,
+      "text": "被问的人会放松，被介绍的人会紧张，这个差别在门口就看得出来。"
+    },
+    {
+      "seq": 17,
+      "speaker_role": "host",
+      "speaker_label": "主持人",
+      "timestamp": "00:04:06",
+      "start_ms": 246000,
+      "text": "听起来像主持人的功夫。"
+    },
+    {
+      "seq": 18,
+      "speaker_role": "guest",
+      "speaker_label": "嘉宾",
+      "timestamp": "00:04:14",
+      "start_ms": 254000,
+      "text": "是，所以我们开始训练业务员做这种提问，而不是背话术。"
+    },
+    {
+      "seq": 19,
+      "speaker_role": "guest",
+      "speaker_label": "嘉宾",
+      "timestamp": "00:04:32",
+      "start_ms": 272000,
+      "text": "话术解决的是怎么说，提问解决的是对方愿不愿意说。"
+    },
+    {
+      "seq": 20,
+      "speaker_role": "host",
+      "speaker_label": "主持人",
+      "timestamp": "00:04:50",
+      "start_ms": 290000,
+      "text": "训练周期多长？"
+    },
+    {
+      "seq": 21,
+      "speaker_role": "guest",
+      "speaker_label": "嘉宾",
+      "timestamp": "00:04:58",
+      "start_ms": 298000,
+      "text": "三个月，前两个月基本没有产出，第三个月才有人主动约。"
+    },
+    {
+      "seq": 22,
+      "speaker_role": "guest",
+      "speaker_label": "嘉宾",
+      "timestamp": "00:05:16",
+      "start_ms": 316000,
+      "text": "我们还专门请了老师，一节课大概是三千元，一周一次。"
+    },
+    {
+      "seq": 23,
+      "speaker_role": "host",
+      "speaker_label": "主持人",
+      "timestamp": "00:05:34",
+      "start_ms": 334000,
+      "text": "成本不低。"
+    },
+    {
+      "seq": 24,
+      "speaker_role": "guest",
+      "speaker_label": "嘉宾",
+      "timestamp": "00:05:42",
+      "start_ms": 342000,
+      "text": "但比起流失一个会员，这点钱不算什么，一个会员一年是两万四。"
+    },
+    {
+      "seq": 25,
+      "speaker_role": "guest",
+      "speaker_label": "嘉宾",
+      "timestamp": "00:06:00",
+      "start_ms": 360000,
+      "text": "信任的复利很慢，但一旦开始，它比任何营销都快。"
+    },
+    {
+      "seq": 26,
+      "speaker_role": "guest",
+      "speaker_label": "嘉宾",
+      "timestamp": "00:06:16",
+      "start_ms": 376000,
+      "text": "需要流程模板的话加我微信 [WECHAT_1]，我发你。"
+    },
+    {
+      "seq": 27,
+      "speaker_role": "host",
+      "speaker_label": "主持人",
+      "timestamp": "00:06:30",
+      "start_ms": 390000,
+      "text": "今天先聊到这，谢谢你。"
+    }
+  ]
+}

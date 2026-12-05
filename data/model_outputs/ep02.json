@@ -1,0 +1,90 @@
+{
+  "version": "ip.quotes.v1",
+  "episode_id": "ep02",
+  "quotes": [
+    {
+      "text": "信任的复利很慢，但一旦开始，它比任何营销都快。",
+      "seq": 25,
+      "speaker_role": "guest",
+      "theme": "观点",
+      "reason": "比喻收尾，好记"
+    },
+    {
+      "text": "话术解决的是怎么说，提问解决的是对方愿不愿意说。",
+      "seq": 19,
+      "speaker_role": "guest",
+      "theme": "观点",
+      "reason": "对照句，冲突清晰"
+    },
+    {
+      "text": "被问的人会放松，被介绍的人会紧张，这个差别在门口就看得出来。",
+      "seq": 16,
+      "speaker_role": "guest",
+      "theme": "反思",
+      "reason": "细节观察，画面感强"
+    },
+    {
+      "text": "是重复的小事，一个人连续三次说到做到，你才会信他。",
+      "seq": 4,
+      "speaker_role": "guest",
+      "theme": "观点",
+      "reason": "给出信任的可操作定义"
+    },
+    {
+      "text": "新人第一次说话的体验，决定了他还来不来第二次。",
+      "seq": 13,
+      "speaker_role": "guest",
+      "theme": "反思",
+      "reason": "点出新人留存的关键"
+    },
+    {
+      "text": "所以我们规定每个小组必须留两个新名额，老成员负责介绍。",
+      "seq": 12,
+      "speaker_role": "guest",
+      "theme": "方法",
+      "reason": "规则具体，可落地"
+    },
+    {
+      "text": "三个月，前两个月基本没有产出，第三个月才有人主动约。",
+      "seq": 21,
+      "speaker_role": "guest",
+      "theme": "经历",
+      "reason": "带周期的真实过程"
+    },
+    {
+      "text": "需要流程模板的话加我微信 [WECHAT_1]，我发你。",
+      "seq": 26,
+      "speaker_role": "guest",
+      "theme": "方法",
+      "reason": "提供模板的入口"
+    },
+    {
+      "text": "我觉得这种小组最后还是变成熟人局，新人根本进不去。",
+      "seq": 10,
+      "speaker_role": "guest",
+      "theme": "观点",
+      "reason": "对熟人局的质疑"
+    },
+    {
+      "text": "我们还专门请了老师，一节课大概是三千元，一周一次。",
+      "seq": 22,
+      "speaker_role": "guest",
+      "theme": "经历",
+      "reason": "培训投入的描述"
+    },
+    {
+      "text": "但比起流失一个会员，这点钱不算什么，一个会员一年是两万四。",
+      "seq": 24,
+      "speaker_role": "guest",
+      "theme": "反思",
+      "reason": "用流失成本反推"
+    },
+    {
+      "text": "差别很大，有固定小组的那批，半年后合作次数是多出来的三倍。",
+      "seq": 7,
+      "speaker_role": "guest",
+      "theme": "经历",
+      "reason": "对比实验的结果"
+    }
+  ]
+}

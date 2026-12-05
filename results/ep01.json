@@ -1,0 +1,62 @@
+{
+  "version": "ip.quotes.v1",
+  "episode_id": "ep01",
+  "quotes": [
+    {
+      "text": "先把连接写进流程，再谈平台，不然平台只是一个更贵的会议室。",
+      "seq": 24,
+      "speaker_role": "guest",
+      "theme": "观点",
+      "reason": "收尾金句，反差强"
+    },
+    {
+      "text": "满意是结果，需求是入口，问错问题就只能拿到客气话。",
+      "seq": 22,
+      "speaker_role": "guest",
+      "theme": "方法",
+      "reason": "对仗结构，适合做封面"
+    },
+    {
+      "text": "记录本身就是一种承诺，写下来的人和没写下来的人，三个月后差得很远。",
+      "seq": 15,
+      "speaker_role": "guest",
+      "theme": "反思",
+      "reason": "把记录提到承诺层面"
+    },
+    {
+      "text": "所以我们把招商业务员的考核改了，从签约数改成撮合数。",
+      "seq": 11,
+      "speaker_role": "guest",
+      "theme": "方法",
+      "reason": "考核改动，可直接抄"
+    },
+    {
+      "text": "因为会员真正缺的不是工位，而是能对上话的人。",
+      "seq": 4,
+      "speaker_role": "guest",
+      "theme": "观点",
+      "reason": "点破真实需求"
+    },
+    {
+      "text": "回访不再问满意度，而是问最近在找什么资源。",
+      "seq": 21,
+      "speaker_role": "guest",
+      "theme": "方法",
+      "reason": "提问方式可迁移"
+    },
+    {
+      "text": "所以转型的核心不是加服务，而是把连接做成日常动作。",
+      "seq": 8,
+      "speaker_role": "guest",
+      "theme": "观点",
+      "reason": "一句话说清转型本质"
+    },
+    {
+      "text": "所以我们的要求是每条记录不超过三十秒就能填完。",
+      "seq": 18,
+      "speaker_role": "guest",
+      "theme": "经历",
+      "reason": "有具体约束，可信"
+    }
+  ]
+}

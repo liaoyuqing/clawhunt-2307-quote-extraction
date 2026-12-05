@@ -1,0 +1,66 @@
+{
+  "queue": "content_review",
+  "stage": "L1",
+  "prompt_version": "ip.quotes.v1",
+  "episode_id": "ep02",
+  "requires_human_review": true,
+  "sendable": false,
+  "candidate_count": 7,
+  "quotes": [
+    {
+      "text": "信任的复利很慢，但一旦开始，它比任何营销都快。",
+      "seq": 25,
+      "speaker_role": "guest",
+      "theme": "观点",
+      "reason": "比喻收尾，好记"
+    },
+    {
+      "text": "话术解决的是怎么说，提问解决的是对方愿不愿意说。",
+      "seq": 19,
+      "speaker_role": "guest",
+      "theme": "观点",
+      "reason": "对照句，冲突清晰"
+    },
+    {
+      "text": "被问的人会放松，被介绍的人会紧张，这个差别在门口就看得出来。",
+      "seq": 16,
+      "speaker_role": "guest",
+      "theme": "反思",
+      "reason": "细节观察，画面感强"
+    },
+    {
+      "text": "是重复的小事，一个人连续三次说到做到，你才会信他。",
+      "seq": 4,
+      "speaker_role": "guest",
+      "theme": "观点",
+      "reason": "给出信任的可操作定义"
+    },
+    {
+      "text": "新人第一次说话的体验，决定了他还来不来第二次。",
+      "seq": 13,
+      "speaker_role": "guest",
+      "theme": "反思",
+      "reason": "点出新人留存的关键"
+    },
+    {
+      "text": "所以我们规定每个小组必须留两个新名，老成员负责介绍。",
+      "seq": 12,
+      "speaker_role": "guest",
+      "theme": "方法",
+      "reason": "规则具体，可落地"
+    },
+    {
+      "text": "三个月，前两个月基本没有产出，第三个月才有人主动约。",
+      "seq": 21,
+      "speaker_role": "guest",
+      "theme": "经历",
+      "reason": "带周期的真实过程"
+    }
+  ],
+  "dropped_summary": {
+    "amount": 2,
+    "business_metric": 1,
+    "placeholder": 1,
+    "speaker_role_not_allowed": 1
+  }
+}

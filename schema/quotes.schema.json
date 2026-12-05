@@ -1,0 +1,72 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/schemas/ip/quotes/ip.quotes.v1.json",
+  "title": "金句候选抽取结果 ip.quotes.v1",
+  "description": "一期脱敏转写稿的金句候选抽取输出。数组顺序即适合程度排序，第一条最推荐。",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "version",
+    "episode_id",
+    "quotes"
+  ],
+  "properties": {
+    "version": {
+      "const": "ip.quotes.v1"
+    },
+    "episode_id": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 64
+    },
+    "quotes": {
+      "type": "array",
+      "minItems": 5,
+      "maxItems": 10,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "text",
+          "seq",
+          "speaker_role",
+          "theme",
+          "reason"
+        ],
+        "properties": {
+          "text": {
+            "type": "string",
+            "minLength": 12,
+            "maxLength": 40
+          },
+          "seq": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 100000
+          },
+          "speaker_role": {
+            "type": "string",
+            "enum": [
+              "host",
+              "guest"
+            ]
+          },
+          "theme": {
+            "type": "string",
+            "enum": [
+              "观点",
+              "经历",
+              "方法",
+              "反思"
+            ]
+          },
+          "reason": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 30
+          }
+        }
+      }
+    }
+  }
+}

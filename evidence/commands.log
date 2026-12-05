@@ -1,0 +1,5 @@
+# 实测命令与退出码
+
+- `python -m pytest` -> 退出码 0，末行：`60 passed in 0.68s`
+- `python scripts/run_fixtures.py` -> 退出码 0，末行：`RESULT: PASS`
+- `python scripts/validate_results.py` -> 退出码 0，末行：`RESULT: PASS`

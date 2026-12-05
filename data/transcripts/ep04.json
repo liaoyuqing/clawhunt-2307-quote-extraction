@@ -1,0 +1,219 @@
+{
+  "episode_id": "ep04",
+  "title": "考核改了，行为才会改",
+  "topic": "招商业务员从签约导向转向撮合导向的考核改造",
+  "source_kind": "fictional_fixture",
+  "sanitized": true,
+  "sanitizer_version": "ip.sanitize.v1",
+  "duration_sec": 411,
+  "segments": [
+    {
+      "seq": 1,
+      "speaker_role": "host",
+      "speaker_label": "主持人",
+      "timestamp": "00:00:09",
+      "start_ms": 9000,
+      "text": "今天聊考核，这是最难改也最有效的一环。"
+    },
+    {
+      "seq": 2,
+      "speaker_role": "guest",
+      "speaker_label": "嘉宾",
+      "timestamp": "00:00:23",
+      "start_ms": 23000,
+      "text": "嗯，考核不改，培训就是表演。"
+    },
+    {
+      "seq": 3,
+      "speaker_role": "host",
+      "speaker_label": "主持人",
+      "timestamp": "00:00:36",
+      "start_ms": 36000,
+      "text": "为什么这么说？"
+    },
+    {
+      "seq": 4,
+      "speaker_role": "guest",
+      "speaker_label": "嘉宾",
+      "timestamp": "00:00:50",
+      "start_ms": 50000,
+      "text": "因为人只会为被计量的东西调整动作，这是很朴素的道理。"
+    },
+    {
+      "seq": 5,
+      "speaker_role": "guest",
+      "speaker_label": "嘉宾",
+      "timestamp": "00:01:08",
+      "start_ms": 68000,
+      "text": "我们以前只考核签约数，结果业务员签完就不管了。"
+    },
+    {
+      "seq": 6,
+      "speaker_role": "host",
+      "speaker_label": "主持人",
+      "timestamp": "00:01:26",
+      "start_ms": 86000,
+      "text": "续约率有多差？"
+    },
+    {
+      "seq": 7,
+      "speaker_role": "guest",
+      "speaker_label": "嘉宾",
+      "timestamp": "00:01:34",
+      "start_ms": 94000,
+      "text": "第一年续约不到一半，第二年才慢慢爬上来。"
+    },
+    {
+      "seq": 8,
+      "speaker_role": "guest",
+      "speaker_label": "嘉宾",
+      "timestamp": "00:01:52",
+      "start_ms": 112000,
+      "text": "改完之后，签约只占三成，撮合和回访占七成。"
+    },
+    {
+      "seq": 9,
+      "speaker_role": "audience",
+      "speaker_label": "听众",
+      "timestamp": "00:02:10",
+      "start_ms": 130000,
+      "text": "这样改业务员不会跑吗，收入直接受影响。"
+    },
+    {
+      "seq": 10,
+      "speaker_role": "host",
+      "speaker_label": "主持人",
+      "timestamp": "00:02:26",
+      "start_ms": 146000,
+      "text": "这是个真问题。"
+    },
+    {
+      "seq": 11,
+      "speaker_role": "guest",
+      "speaker_label": "嘉宾",
+      "timestamp": "00:02:34",
+      "start_ms": 154000,
+      "text": "会跑，第一年走了四个人，我们认了这个代价。"
+    },
+    {
+      "seq": 12,
+      "speaker_role": "guest",
+      "speaker_label": "嘉宾",
+      "timestamp": "00:02:52",
+      "start_ms": 172000,
+      "text": "但留下来的人，人均产出反而更高，因为他不再靠运气。"
+    },
+    {
+      "seq": 13,
+      "speaker_role": "host",
+      "speaker_label": "主持人",
+      "timestamp": "00:03:10",
+      "start_ms": 190000,
+      "text": "撮合怎么计量？"
+    },
+    {
+      "seq": 14,
+      "speaker_role": "guest",
+      "speaker_label": "嘉宾",
+      "timestamp": "00:03:18",
+      "start_ms": 198000,
+      "text": "一次有效的撮合要满足三个条件：双方见面、有明确下一步、能追溯。"
+    },
+    {
+      "seq": 15,
+      "speaker_role": "guest",
+      "speaker_label": "嘉宾",
+      "timestamp": "00:03:42",
+      "start_ms": 222000,
+      "text": "只算见面不算下一步，就会变成拍照打卡。"
+    },
+    {
+      "seq": 16,
+      "speaker_role": "host",
+      "speaker_label": "主持人",
+      "timestamp": "00:04:00",
+      "start_ms": 240000,
+      "text": "指标会被钻空子吗？"
+    },
+    {
+      "seq": 17,
+      "speaker_role": "guest",
+      "speaker_label": "嘉宾",
+      "timestamp": "00:04:08",
+      "start_ms": 248000,
+      "text": "一定会，所以我们每个月抽查一成，抽查由不背指标的人做。"
+    },
+    {
+      "seq": 18,
+      "speaker_role": "guest",
+      "speaker_label": "嘉宾",
+      "timestamp": "00:04:30",
+      "start_ms": 270000,
+      "text": "抽查的人不背指标，他才敢说真话，这条比制度本身重要。"
+    },
+    {
+      "seq": 19,
+      "speaker_role": "host",
+      "speaker_label": "主持人",
+      "timestamp": "00:04:48",
+      "start_ms": 288000,
+      "text": "系统上怎么支撑？"
+    },
+    {
+      "seq": 20,
+      "speaker_role": "guest",
+      "speaker_label": "嘉宾",
+      "timestamp": "00:04:56",
+      "start_ms": 296000,
+      "text": "每条撮合在系统里是一条记录，状态从待见面走到已成交。"
+    },
+    {
+      "seq": 21,
+      "speaker_role": "guest",
+      "speaker_label": "嘉宾",
+      "timestamp": "00:05:18",
+      "start_ms": 318000,
+      "text": "嗯，状态字段不要超过六个，多了就没人维护。"
+    },
+    {
+      "seq": 22,
+      "speaker_role": "host",
+      "speaker_label": "主持人",
+      "timestamp": "00:05:36",
+      "start_ms": 336000,
+      "text": "成本呢？"
+    },
+    {
+      "seq": 23,
+      "speaker_role": "guest",
+      "speaker_label": "嘉宾",
+      "timestamp": "00:05:44",
+      "start_ms": 344000,
+      "text": "系统改造花了大约十二万元，一年就回本了。"
+    },
+    {
+      "seq": 24,
+      "speaker_role": "guest",
+      "speaker_label": "嘉宾",
+      "timestamp": "00:06:06",
+      "start_ms": 366000,
+      "text": "考核的本质不是分钱，是告诉团队什么行为值得被看见。"
+    },
+    {
+      "seq": 25,
+      "speaker_role": "guest",
+      "speaker_label": "嘉宾",
+      "timestamp": "00:06:24",
+      "start_ms": 384000,
+      "text": "要表格的话联系我助理 [PHONE_2]，她能发。"
+    },
+    {
+      "seq": 26,
+      "speaker_role": "host",
+      "speaker_label": "主持人",
+      "timestamp": "00:06:38",
+      "start_ms": 398000,
+      "text": "好，今天就到这里。"
+    }
+  ]
+}

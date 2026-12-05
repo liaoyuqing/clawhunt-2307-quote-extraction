@@ -1,0 +1,211 @@
+{
+  "episode_id": "ep03",
+  "title": "内容不是灵感，是流水线",
+  "topic": "个人 IP 内容生产的流程化与素材库建设",
+  "source_kind": "fictional_fixture",
+  "sanitized": true,
+  "sanitizer_version": "ip.sanitize.v1",
+  "duration_sec": 388,
+  "segments": [
+    {
+      "seq": 1,
+      "speaker_role": "host",
+      "speaker_label": "主持人",
+      "timestamp": "00:00:11",
+      "start_ms": 11000,
+      "text": "这一期我们聊内容生产，很多人卡在不知道写什么。"
+    },
+    {
+      "seq": 2,
+      "speaker_role": "guest",
+      "speaker_label": "嘉宾",
+      "timestamp": "00:00:26",
+      "start_ms": 26000,
+      "text": "嗯，我觉得不知道写什么，本质是素材没存下来。"
+    },
+    {
+      "seq": 3,
+      "speaker_role": "host",
+      "speaker_label": "主持人",
+      "timestamp": "00:00:40",
+      "start_ms": 40000,
+      "text": "素材要怎么存？"
+    },
+    {
+      "seq": 4,
+      "speaker_role": "guest",
+      "speaker_label": "嘉宾",
+      "timestamp": "00:00:54",
+      "start_ms": 54000,
+      "text": "我们要求每次客户沟通结束，三句话记下对方最在意的问题。"
+    },
+    {
+      "seq": 5,
+      "speaker_role": "guest",
+      "speaker_label": "嘉宾",
+      "timestamp": "00:01:12",
+      "start_ms": 72000,
+      "text": "一句话是问题，一句话是我的回答，一句话是还没想清楚的地方。"
+    },
+    {
+      "seq": 6,
+      "speaker_role": "host",
+      "speaker_label": "主持人",
+      "timestamp": "00:01:30",
+      "start_ms": 90000,
+      "text": "三个月能攒多少？"
+    },
+    {
+      "seq": 7,
+      "speaker_role": "guest",
+      "speaker_label": "嘉宾",
+      "timestamp": "00:01:38",
+      "start_ms": 98000,
+      "text": "大概两百多条，够写半年的选题了。"
+    },
+    {
+      "seq": 8,
+      "speaker_role": "guest",
+      "speaker_label": "嘉宾",
+      "timestamp": "00:01:55",
+      "start_ms": 115000,
+      "text": "写不出来的时候不是缺才华，是缺可以复用的原料。"
+    },
+    {
+      "seq": 9,
+      "speaker_role": "audience",
+      "speaker_label": "听众",
+      "timestamp": "00:02:12",
+      "start_ms": 132000,
+      "text": "我试过记素材，坚持不到两周就断了，太麻烦。"
+    },
+    {
+      "seq": 10,
+      "speaker_role": "host",
+      "speaker_label": "主持人",
+      "timestamp": "00:02:28",
+      "start_ms": 148000,
+      "text": "这个反馈很常见。"
+    },
+    {
+      "seq": 11,
+      "speaker_role": "guest",
+      "speaker_label": "嘉宾",
+      "timestamp": "00:02:36",
+      "start_ms": 156000,
+      "text": "所以我们把记录做进微信里，一句话发给自己的号，晚上再归档。"
+    },
+    {
+      "seq": 12,
+      "speaker_role": "guest",
+      "speaker_label": "嘉宾",
+      "timestamp": "00:02:58",
+      "start_ms": 178000,
+      "text": "嗯，归档这个动作最好不要超过五分钟，否则一定会拖到明天。"
+    },
+    {
+      "seq": 13,
+      "speaker_role": "host",
+      "speaker_label": "主持人",
+      "timestamp": "00:03:14",
+      "start_ms": 194000,
+      "text": "选题会怎么开？"
+    },
+    {
+      "seq": 14,
+      "speaker_role": "guest",
+      "speaker_label": "嘉宾",
+      "timestamp": "00:03:22",
+      "start_ms": 202000,
+      "text": "每周一次，只做一件事，把素材贴到四个固定的栏目下面。"
+    },
+    {
+      "seq": 15,
+      "speaker_role": "guest",
+      "speaker_label": "嘉宾",
+      "timestamp": "00:03:44",
+      "start_ms": 224000,
+      "text": "栏目固定了，选题就不再靠当天的情绪，而是靠库存。"
+    },
+    {
+      "seq": 16,
+      "speaker_role": "host",
+      "speaker_label": "主持人",
+      "timestamp": "00:04:02",
+      "start_ms": 242000,
+      "text": "那写作和拍摄呢？"
+    },
+    {
+      "seq": 17,
+      "speaker_role": "guest",
+      "speaker_label": "嘉宾",
+      "timestamp": "00:04:10",
+      "start_ms": 250000,
+      "text": "一条内容拆成三段：开场给冲突，中间给方法，结尾给一句能记住的话。"
+    },
+    {
+      "seq": 18,
+      "speaker_role": "guest",
+      "speaker_label": "嘉宾",
+      "timestamp": "00:04:34",
+      "start_ms": 274000,
+      "text": "外包拍摄一集大概两千元，比自己买设备划算得多。"
+    },
+    {
+      "seq": 19,
+      "speaker_role": "guest",
+      "speaker_label": "嘉宾",
+      "timestamp": "00:04:52",
+      "start_ms": 292000,
+      "text": "但脚本必须自己写，别人写不出你踩过的坑。"
+    },
+    {
+      "seq": 20,
+      "speaker_role": "host",
+      "speaker_label": "主持人",
+      "timestamp": "00:05:10",
+      "start_ms": 310000,
+      "text": "有失败的内容吗？"
+    },
+    {
+      "seq": 21,
+      "speaker_role": "guest",
+      "speaker_label": "嘉宾",
+      "timestamp": "00:05:18",
+      "start_ms": 318000,
+      "text": "有，我们做过一季纯干货，播放量掉了四成，因为没有人味。"
+    },
+    {
+      "seq": 22,
+      "speaker_role": "guest",
+      "speaker_label": "嘉宾",
+      "timestamp": "00:05:40",
+      "start_ms": 340000,
+      "text": "干货让人收藏，故事让人转发，这两件事不能互相替代。"
+    },
+    {
+      "seq": 23,
+      "speaker_role": "host",
+      "speaker_label": "主持人",
+      "timestamp": "00:05:58",
+      "start_ms": 358000,
+      "text": "最后一句建议。"
+    },
+    {
+      "seq": 24,
+      "speaker_role": "guest",
+      "speaker_label": "嘉宾",
+      "timestamp": "00:06:06",
+      "start_ms": 366000,
+      "text": "先建库存再谈更新频率，否则更新就是消耗自己。"
+    },
+    {
+      "seq": 25,
+      "speaker_role": "guest",
+      "speaker_label": "嘉宾",
+      "timestamp": "00:06:22",
+      "start_ms": 382000,
+      "text": "素材模板可以找助理要，邮箱是 [EMAIL_1]。"
+    }
+  ]
+}

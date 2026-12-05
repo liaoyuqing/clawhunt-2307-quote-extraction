@@ -1,0 +1,118 @@
+{
+  "version": "ip.quotes.v1",
+  "episode_id": "ep01",
+  "quotes": [
+    {
+      "text": "先把连接写进流程，再谈平台，不然平台只是一个更贵的会议室。",
+      "seq": 24,
+      "speaker_role": "guest",
+      "theme": "观点",
+      "reason": "收尾金句，反差强"
+    },
+    {
+      "text": "满意是结果，需求是入口，问错问题就只能拿到客气话。",
+      "seq": 22,
+      "speaker_role": "guest",
+      "theme": "方法",
+      "reason": "对仗结构，适合做封面"
+    },
+    {
+      "text": "记录本身就是一种承诺，写下来的人和没写下来的人，三个月后差得很远。",
+      "seq": 15,
+      "speaker_role": "guest",
+      "theme": "反思",
+      "reason": "把记录提到承诺层面"
+    },
+    {
+      "text": "所以我们把招商业务员的考核改了，从签约数改成撮合数。",
+      "seq": 11,
+      "speaker_role": "guest",
+      "theme": "方法",
+      "reason": "考核改动，可直接抄"
+    },
+    {
+      "text": "因为会员真正缺的不是工位，而是能对上话的人。",
+      "seq": 4,
+      "speaker_role": "guest",
+      "theme": "观点",
+      "reason": "点破真实需求"
+    },
+    {
+      "text": "回访不再问满意度，而是问最近在找什么资源。",
+      "seq": 21,
+      "speaker_role": "guest",
+      "theme": "方法",
+      "reason": "提问方式可迁移"
+    },
+    {
+      "text": "所以转型的核心不是加服务，而是把连接做成日常动作。",
+      "seq": 8,
+      "speaker_role": "guest",
+      "theme": "观点",
+      "reason": "一句话说清转型本质"
+    },
+    {
+      "text": "所以我们的要求是每条记录不超过三十秒就能填完。",
+      "seq": 18,
+      "speaker_role": "guest",
+      "theme": "经历",
+      "reason": "有具体约束，可信"
+    },
+    {
+      "text": "会后可以打我电话，号码是 [PHONE_1]。",
+      "seq": 25,
+      "speaker_role": "guest",
+      "theme": "经历",
+      "reason": "结尾联系方式的铺垫"
+    },
+    {
+      "text": "我插一句，我交了三年会费，从来没人主动给我介绍过客户。",
+      "seq": 9,
+      "speaker_role": "guest",
+      "theme": "观点",
+      "reason": "听众的强观点，情绪饱满"
+    },
+    {
+      "text": "去年这块投了大概八十万元，摊到每个会员身上其实不多。",
+      "seq": 17,
+      "speaker_role": "guest",
+      "theme": "经历",
+      "reason": "投入与摊薄的说法"
+    },
+    {
+      "text": "不到一成吧，具体数字我现在不好说。",
+      "seq": 7,
+      "speaker_role": "guest",
+      "theme": "经历",
+      "reason": "给出成交比例"
+    },
+    {
+      "text": "如果工具让人多想一步，人就会放弃，这个规律我们试过很多次，后来干脆把字段砍到八个以内。",
+      "seq": 19,
+      "speaker_role": "guest",
+      "theme": "反思",
+      "reason": "工具设计与放弃的关系"
+    },
+    {
+      "text": "会员缺的从来不是工位，而是能对上话的人。",
+      "seq": 4,
+      "speaker_role": "guest",
+      "theme": "观点",
+      "reason": "改写测试：换了词"
+    },
+    {
+      "text": "回访不再问满意度，而是问最近在找什么资源。满意是结果，需求是入口。",
+      "seq": 21,
+      "speaker_role": "guest",
+      "theme": "方法",
+      "reason": "跨段拼接测试"
+    },
+    {
+      "text": "所以转型的核心不是加服务，而是把连接做成日常动作。",
+      "seq": 8,
+      "speaker_role": "guest",
+      "theme": "观点",
+      "reason": "这条理由写得非常长，明显超过了三十个字符的上限，用来验证理由长度校验是否生效"
+    }
+  ]
+}

@@ -1,0 +1,219 @@
+{
+  "episode_id": "ep01",
+  "title": "从场地到连接：会员空间的第二次定义",
+  "topic": "会员制空间从场地运营转向资源连接的组织改造",
+  "source_kind": "fictional_fixture",
+  "sanitized": true,
+  "sanitizer_version": "ip.sanitize.v1",
+  "duration_sec": 402,
+  "segments": [
+    {
+      "seq": 1,
+      "speaker_role": "host",
+      "speaker_label": "主持人",
+      "timestamp": "00:00:12",
+      "start_ms": 12000,
+      "text": "欢迎回到会员空间观察，今天我们聊一个正在发生的变化。"
+    },
+    {
+      "seq": 2,
+      "speaker_role": "guest",
+      "speaker_label": "嘉宾",
+      "timestamp": "00:00:25",
+      "start_ms": 25000,
+      "text": "我们原来把自己定义成场地运营方，收租金、做服务。"
+    },
+    {
+      "seq": 3,
+      "speaker_role": "host",
+      "speaker_label": "主持人",
+      "timestamp": "00:00:41",
+      "start_ms": 41000,
+      "text": "那现在这个定义为什么不够用了？"
+    },
+    {
+      "seq": 4,
+      "speaker_role": "guest",
+      "speaker_label": "嘉宾",
+      "timestamp": "00:00:58",
+      "start_ms": 58000,
+      "text": "因为会员真正缺的不是工位，而是能对上话的人。"
+    },
+    {
+      "seq": 5,
+      "speaker_role": "guest",
+      "speaker_label": "嘉宾",
+      "timestamp": "00:01:12",
+      "start_ms": 72000,
+      "text": "嗯，我们做过一次统计，会员之间互相成交的比例很低。"
+    },
+    {
+      "seq": 6,
+      "speaker_role": "host",
+      "speaker_label": "主持人",
+      "timestamp": "00:01:30",
+      "start_ms": 90000,
+      "text": "低到什么程度？"
+    },
+    {
+      "seq": 7,
+      "speaker_role": "guest",
+      "speaker_label": "嘉宾",
+      "timestamp": "00:01:35",
+      "start_ms": 95000,
+      "text": "不到一成吧，具体数字我现在不好说。"
+    },
+    {
+      "seq": 8,
+      "speaker_role": "guest",
+      "speaker_label": "嘉宾",
+      "timestamp": "00:01:52",
+      "start_ms": 112000,
+      "text": "所以转型的核心不是加服务，而是把连接做成日常动作。"
+    },
+    {
+      "seq": 9,
+      "speaker_role": "audience",
+      "speaker_label": "听众",
+      "timestamp": "00:02:10",
+      "start_ms": 130000,
+      "text": "我插一句，我交了三年会费，从来没人主动给我介绍过客户。"
+    },
+    {
+      "seq": 10,
+      "speaker_role": "host",
+      "speaker_label": "主持人",
+      "timestamp": "00:02:28",
+      "start_ms": 148000,
+      "text": "这句话其实挺扎心的。"
+    },
+    {
+      "seq": 11,
+      "speaker_role": "guest",
+      "speaker_label": "嘉宾",
+      "timestamp": "00:02:35",
+      "start_ms": 155000,
+      "text": "对，所以我们把招商业务员的考核改了，从签约数改成撮合数。"
+    },
+    {
+      "seq": 12,
+      "speaker_role": "guest",
+      "speaker_label": "嘉宾",
+      "timestamp": "00:02:58",
+      "start_ms": 178000,
+      "text": "嗯，一开始团队是抗拒的，因为撮合这件事没法立刻算钱。"
+    },
+    {
+      "seq": 13,
+      "speaker_role": "host",
+      "speaker_label": "主持人",
+      "timestamp": "00:03:15",
+      "start_ms": 195000,
+      "text": "那你们怎么让它变成可执行的流程？"
+    },
+    {
+      "seq": 14,
+      "speaker_role": "guest",
+      "speaker_label": "嘉宾",
+      "timestamp": "00:03:22",
+      "start_ms": 202000,
+      "text": "我们把每次见面都记录成一条资源线索，谁跟进、进展到哪一步，都在系统里。"
+    },
+    {
+      "seq": 15,
+      "speaker_role": "guest",
+      "speaker_label": "嘉宾",
+      "timestamp": "00:03:48",
+      "start_ms": 228000,
+      "text": "记录本身就是一种承诺，写下来的人和没写下来的人，三个月后差得很远。"
+    },
+    {
+      "seq": 16,
+      "speaker_role": "host",
+      "speaker_label": "主持人",
+      "timestamp": "00:04:05",
+      "start_ms": 245000,
+      "text": "这会带来很重的录入负担吧？"
+    },
+    {
+      "seq": 17,
+      "speaker_role": "guest",
+      "speaker_label": "嘉宾",
+      "timestamp": "00:04:12",
+      "start_ms": 252000,
+      "text": "去年这块投了大概八十万元，摊到每个会员身上其实不多。"
+    },
+    {
+      "seq": 18,
+      "speaker_role": "guest",
+      "speaker_label": "嘉宾",
+      "timestamp": "00:04:30",
+      "start_ms": 270000,
+      "text": "所以我们的要求是每条记录不超过三十秒就能填完。"
+    },
+    {
+      "seq": 19,
+      "speaker_role": "guest",
+      "speaker_label": "嘉宾",
+      "timestamp": "00:04:48",
+      "start_ms": 288000,
+      "text": "如果工具让人多想一步，人就会放弃，这个规律我们试过很多次，后来干脆把字段砍到八个以内。"
+    },
+    {
+      "seq": 20,
+      "speaker_role": "host",
+      "speaker_label": "主持人",
+      "timestamp": "00:05:05",
+      "start_ms": 305000,
+      "text": "听说你们也换了会员回访的方式？"
+    },
+    {
+      "seq": 21,
+      "speaker_role": "guest",
+      "speaker_label": "嘉宾",
+      "timestamp": "00:05:12",
+      "start_ms": 312000,
+      "text": "对，回访不再问满意度，而是问最近在找什么资源。"
+    },
+    {
+      "seq": 22,
+      "speaker_role": "guest",
+      "speaker_label": "嘉宾",
+      "timestamp": "00:05:30",
+      "start_ms": 330000,
+      "text": "满意是结果，需求是入口，问错问题就只能拿到客气话。"
+    },
+    {
+      "seq": 23,
+      "speaker_role": "host",
+      "speaker_label": "主持人",
+      "timestamp": "00:05:48",
+      "start_ms": 348000,
+      "text": "最后给正在转型的同业一句建议。"
+    },
+    {
+      "seq": 24,
+      "speaker_role": "guest",
+      "speaker_label": "嘉宾",
+      "timestamp": "00:05:55",
+      "start_ms": 355000,
+      "text": "先把连接写进流程，再谈平台，不然平台只是一个更贵的会议室。"
+    },
+    {
+      "seq": 25,
+      "speaker_role": "guest",
+      "speaker_label": "嘉宾",
+      "timestamp": "00:06:10",
+      "start_ms": 370000,
+      "text": "会后可以打我电话，号码是 [PHONE_1]。"
+    },
+    {
+      "seq": 26,
+      "speaker_role": "host",
+      "speaker_label": "主持人",
+      "timestamp": "00:06:20",
+      "start_ms": 380000,
+      "text": "好，这期就到这里，我们下期聊会员数据的边界。"
+    }
+  ]
+}

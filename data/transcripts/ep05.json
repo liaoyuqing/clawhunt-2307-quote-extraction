@@ -1,0 +1,219 @@
+{
+  "episode_id": "ep05",
+  "title": "数据的边界感",
+  "topic": "会员数据的采集边界、脱敏与对外表达纪律",
+  "source_kind": "fictional_fixture",
+  "sanitized": true,
+  "sanitizer_version": "ip.sanitize.v1",
+  "duration_sec": 405,
+  "segments": [
+    {
+      "seq": 1,
+      "speaker_role": "host",
+      "speaker_label": "主持人",
+      "timestamp": "00:00:13",
+      "start_ms": 13000,
+      "text": "最后一期聊边界，这个话题容易被忽略。"
+    },
+    {
+      "seq": 2,
+      "speaker_role": "guest",
+      "speaker_label": "嘉宾",
+      "timestamp": "00:00:27",
+      "start_ms": 27000,
+      "text": "嗯，数据用得好是资源，用过头就是风险。"
+    },
+    {
+      "seq": 3,
+      "speaker_role": "host",
+      "speaker_label": "主持人",
+      "timestamp": "00:00:42",
+      "start_ms": 42000,
+      "text": "边界从哪里划？"
+    },
+    {
+      "seq": 4,
+      "speaker_role": "guest",
+      "speaker_label": "嘉宾",
+      "timestamp": "00:00:56",
+      "start_ms": 56000,
+      "text": "从会员知道自己被记录了什么开始，这一条不能省。"
+    },
+    {
+      "seq": 5,
+      "speaker_role": "guest",
+      "speaker_label": "嘉宾",
+      "timestamp": "00:01:14",
+      "start_ms": 74000,
+      "text": "我们每季度给会员一份数据清单，写清楚记了什么、给谁看。"
+    },
+    {
+      "seq": 6,
+      "speaker_role": "host",
+      "speaker_label": "主持人",
+      "timestamp": "00:01:32",
+      "start_ms": 92000,
+      "text": "会员会在意吗？"
+    },
+    {
+      "seq": 7,
+      "speaker_role": "guest",
+      "speaker_label": "嘉宾",
+      "timestamp": "00:01:40",
+      "start_ms": 100000,
+      "text": "在意，但更在意的是不知道，知道了反而安心。"
+    },
+    {
+      "seq": 8,
+      "speaker_role": "guest",
+      "speaker_label": "嘉宾",
+      "timestamp": "00:01:58",
+      "start_ms": 118000,
+      "text": "对外讲案例时，我们把公司名、人名、金额全部去掉。"
+    },
+    {
+      "seq": 9,
+      "speaker_role": "audience",
+      "speaker_label": "听众",
+      "timestamp": "00:02:16",
+      "start_ms": 136000,
+      "text": "去掉金额之后案例就没有说服力了，这不是自欺欺人吗。"
+    },
+    {
+      "seq": 10,
+      "speaker_role": "host",
+      "speaker_label": "主持人",
+      "timestamp": "00:02:32",
+      "start_ms": 152000,
+      "text": "这个反驳挺有力。"
+    },
+    {
+      "seq": 11,
+      "speaker_role": "guest",
+      "speaker_label": "嘉宾",
+      "timestamp": "00:02:40",
+      "start_ms": 160000,
+      "text": "说服力不该建立在别人的商业数据上，这是底线不是技巧。"
+    },
+    {
+      "seq": 12,
+      "speaker_role": "guest",
+      "speaker_label": "嘉宾",
+      "timestamp": "00:02:58",
+      "start_ms": 178000,
+      "text": "嗯，我们内部有个规矩，没公开的数字一律不进对外材料。"
+    },
+    {
+      "seq": 13,
+      "speaker_role": "host",
+      "speaker_label": "主持人",
+      "timestamp": "00:03:16",
+      "start_ms": 196000,
+      "text": "那内部呢？"
+    },
+    {
+      "seq": 14,
+      "speaker_role": "guest",
+      "speaker_label": "嘉宾",
+      "timestamp": "00:03:24",
+      "start_ms": 204000,
+      "text": "内部也分级，能看到明细的只有三个人。"
+    },
+    {
+      "seq": 15,
+      "speaker_role": "guest",
+      "speaker_label": "嘉宾",
+      "timestamp": "00:03:42",
+      "start_ms": 222000,
+      "text": "权限不是信任问题，是责任问题，出事要能找到人。"
+    },
+    {
+      "seq": 16,
+      "speaker_role": "host",
+      "speaker_label": "主持人",
+      "timestamp": "00:04:00",
+      "start_ms": 240000,
+      "text": "脱敏怎么做？"
+    },
+    {
+      "seq": 17,
+      "speaker_role": "guest",
+      "speaker_label": "嘉宾",
+      "timestamp": "00:04:08",
+      "start_ms": 248000,
+      "text": "统一入口做一次，手机号、微信号、邮箱都替换成占位符。"
+    },
+    {
+      "seq": 18,
+      "speaker_role": "guest",
+      "speaker_label": "嘉宾",
+      "timestamp": "00:04:30",
+      "start_ms": 270000,
+      "text": "只在入口脱敏不够，导出、转发、截图这三条路都要堵住。"
+    },
+    {
+      "seq": 19,
+      "speaker_role": "host",
+      "speaker_label": "主持人",
+      "timestamp": "00:04:48",
+      "start_ms": 288000,
+      "text": "有人绕过吗？"
+    },
+    {
+      "seq": 20,
+      "speaker_role": "guest",
+      "speaker_label": "嘉宾",
+      "timestamp": "00:04:56",
+      "start_ms": 296000,
+      "text": "有，所以我们把导出权限收回到两个人手上，其他人都走申请。"
+    },
+    {
+      "seq": 21,
+      "speaker_role": "guest",
+      "speaker_label": "嘉宾",
+      "timestamp": "00:05:18",
+      "start_ms": 318000,
+      "text": "审计日志不是给监管看的，是给自己留退路的。"
+    },
+    {
+      "seq": 22,
+      "speaker_role": "host",
+      "speaker_label": "主持人",
+      "timestamp": "00:05:36",
+      "start_ms": 336000,
+      "text": "给同行一句话。"
+    },
+    {
+      "seq": 23,
+      "speaker_role": "guest",
+      "speaker_label": "嘉宾",
+      "timestamp": "00:05:44",
+      "start_ms": 344000,
+      "text": "先把不能做的事写下来，剩下的才是可以做的事。"
+    },
+    {
+      "seq": 24,
+      "speaker_role": "guest",
+      "speaker_label": "嘉宾",
+      "timestamp": "00:06:02",
+      "start_ms": 362000,
+      "text": "培训预算一年五万元，比一次事故便宜太多。"
+    },
+    {
+      "seq": 25,
+      "speaker_role": "guest",
+      "speaker_label": "嘉宾",
+      "timestamp": "00:06:20",
+      "start_ms": 380000,
+      "text": "有问题发邮件到 [EMAIL_2]，我们不私聊谈数据。"
+    },
+    {
+      "seq": 26,
+      "speaker_role": "host",
+      "speaker_label": "主持人",
+      "timestamp": "00:06:34",
+      "start_ms": 394000,
+      "text": "这一季就到这里，谢谢大家。"
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "version": "ip.quotes.v1",
+  "episode_id": "ep03",
+  "quotes": [
+    {
+      "text": "写不出来的时候不是缺才华，是缺可以复用的原料。",
+      "seq": 8,
+      "speaker_role": "guest",
+      "theme": "观点",
+      "reason": "把才华问题还原成素材问题"
+    },
+    {
+      "text": "栏目固定了，选题就不再靠当天的情绪，而是靠库存。",
+      "seq": 15,
+      "speaker_role": "guest",
+      "theme": "观点",
+      "reason": "对比句，反常识"
+    },
+    {
+      "text": "干货让人收藏，故事让人转发，这两件事不能互相替代。",
+      "seq": 22,
+      "speaker_role": "guest",
+      "theme": "观点",
+      "reason": "两句对仗，适合传播"
+    },
+    {
+      "text": "一句话是问题，一句话是我的回答，一句话是还没想清楚的地方。",
+      "seq": 5,
+      "speaker_role": "guest",
+      "theme": "方法",
+      "reason": "三句话模板可直接照做"
+    },
+    {
+      "text": "一条内容拆成三段：开场给冲突，中间给方法，结尾给一句能记住的话。",
+      "seq": 17,
+      "speaker_role": "guest",
+      "theme": "方法",
+      "reason": "内容结构拆解清楚"
+    },
+    {
+      "text": "每周一次，只做一件事，把素材贴到四个固定的栏目下面。",
+      "seq": 14,
+      "speaker_role": "guest",
+      "theme": "方法",
+      "reason": "固定栏目，流程具体"
+    },
+    {
+      "text": "归档这个动作最好不要超过五分钟，否则一定会拖到明天。",
+      "seq": 12,
+      "speaker_role": "guest",
+      "theme": "反思",
+      "reason": "给出时间阈值，好执行"
+    },
+    {
+      "text": "我觉得不知道写什么，本质是素材没存下来。",
+      "seq": 2,
+      "speaker_role": "guest",
+      "theme": "观点",
+      "reason": "一句话戳中拖延"
+    },
+    {
+      "text": "我们要求每次客户沟通结束，三句话记下对方最在意的问题。",
+      "seq": 4,
+      "speaker_role": "guest",
+      "theme": "方法",
+      "reason": "记录习惯可复制"
+    },
+    {
+      "text": "所以我们把记录做进微信里，一句话发给自己的号，晚上再归档。",
+      "seq": 11,
+      "speaker_role": "guest",
+      "theme": "方法",
+      "reason": "降低摩擦的具体做法"
+    }
+  ]
+}
