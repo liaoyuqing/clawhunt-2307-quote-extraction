@@ -52,7 +52,7 @@ def main() -> int:
         (results_dir / f"{ep}.json").write_text(
             json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
         )
-        (results_dir / f"{ep}-review-task.json").write_text(
+        (results_dir / f"{ep}-l1-draft.json").write_text(
             json.dumps(result.draft.review_task(), ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
         )
 

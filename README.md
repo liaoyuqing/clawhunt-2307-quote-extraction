@@ -31,7 +31,8 @@ app/ip/quotes/extractor.py         调用层：ModelClient 协议 + 桩 + 真实
 app/main.py                        可选 FastAPI 挂载点
 data/transcripts/ep01..ep05.json   5 期虚构转写稿（每期 25–27 段）
 data/model_outputs/ep01..ep05.json 离线桩的预置模型输出（含故意违规的陷阱候选）
-results/ep01..ep05.json            5 期实际运行结果
+results/ep01..ep05.json            5 期实际运行结果（quotes[]，Schema 校验对象）
+results/ep01..ep05-l1-draft.json   L1 草稿队列任务体（stage/requires_human_review/sendable + 丢弃摘要）
 results/control-ledger.json        控制台账（条数、丢弃原因分布、逐条 AC 结论）
 scripts/run_fixtures.py            跑 5 期 + 写结果 + 台账 + AC2/AC3 自动检查
 scripts/validate_results.py        对 results/*.json 做 JSON Schema 校验

@@ -1,0 +1,79 @@
+{
+  "queue": "content_review",
+  "stage": "L1",
+  "prompt_version": "ip.quotes.v1",
+  "episode_id": "ep05",
+  "requires_human_review": true,
+  "sendable": false,
+  "candidate_count": 9,
+  "quotes": [
+    {
+      "text": "说服力不该建立在别人的商业数据上，这是底线不是技巧。",
+      "seq": 11,
+      "speaker_role": "guest",
+      "theme": "观点",
+      "reason": "底线表述，立场鲜明"
+    },
+    {
+      "text": "先把不能做的事写下来，剩下的才是可以做的事。",
+      "seq": 23,
+      "speaker_role": "guest",
+      "theme": "方法",
+      "reason": "反向清单，易传播"
+    },
+    {
+      "text": "我们内部有个规矩，没公开的数字一律不进对外材料。",
+      "seq": 12,
+      "speaker_role": "guest",
+      "theme": "方法",
+      "reason": "内部规矩，边界清楚"
+    },
+    {
+      "text": "只在入口脱敏不够，导出、转发、截图这三条路都要堵住。",
+      "seq": 18,
+      "speaker_role": "guest",
+      "theme": "反思",
+      "reason": "指出脱敏的三个漏点"
+    },
+    {
+      "text": "权限不是信任问题，是责任问题，出事要能找到人。",
+      "seq": 15,
+      "speaker_role": "guest",
+      "theme": "观点",
+      "reason": "把权限问题讲透"
+    },
+    {
+      "text": "从会员知道自己被记录了什么开始，这一条不能省。",
+      "seq": 4,
+      "speaker_role": "guest",
+      "theme": "观点",
+      "reason": "一句话给出边界起点"
+    },
+    {
+      "text": "审计日志不是给监管看的，是给自己留退路的。",
+      "seq": 21,
+      "speaker_role": "guest",
+      "theme": "反思",
+      "reason": "重新解释审计日志"
+    },
+    {
+      "text": "数据用得好是资源，用过头就是风险。",
+      "seq": 2,
+      "speaker_role": "guest",
+      "theme": "观点",
+      "reason": "短句对仗，好记"
+    },
+    {
+      "text": "在意，但更在意的是不知道，知道了反而安心。",
+      "seq": 7,
+      "speaker_role": "guest",
+      "theme": "经历",
+      "reason": "回应真实顾虑"
+    }
+  ],
+  "dropped_summary": {
+    "amount": 1,
+    "placeholder": 1,
+    "speaker_role_not_allowed": 1
+  }
+}
