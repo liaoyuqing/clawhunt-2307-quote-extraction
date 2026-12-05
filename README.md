@@ -51,7 +51,7 @@ python -m pytest
 预期末行（实测）：
 
 ```text
-60 passed in 0.83s
+74 passed（耗时随机器不同，末行以 evidence/pytest.log 为准）
 ```
 
 跑 5 期样例并做 AC 自动检查：
@@ -161,6 +161,7 @@ class ModelClient(Protocol):
 | 含掩码标记句子不入选 | `validators.py` 的 `MASK_TOKEN_PATTERN` 拦截 | `tests/test_validators.py::test_mask_token_candidate_is_dropped`、`test_no_mask_token_quote` |
 | audience 不入选 | 角色枚举 + 与原文角色比对 | `tests/test_validators.py::test_audience_candidate_is_dropped`、`test_no_audience_quote` |
 | 提示词含版本号与 3 条 few-shot | `prompts/ip_quotes_v1.md` | `tests/test_extractor.py::test_prompt_has_version_and_three_few_shots` |
+| 未脱敏（含分隔符/掩码/+86 手机号）转写稿拒绝调用 | `app/ip/sanitize.py` 的 `_has_phone` + `assert_sanitized` | `tests/test_sanitize.py`（14 条，含 plain/hyphen/space/masked/cc 五种写法） |
 
 ## 10. 已知限制
 
